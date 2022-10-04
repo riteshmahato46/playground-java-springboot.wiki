@@ -22,12 +22,12 @@ These APIs can be used for Monitoring our app, gathering metrics, understanding 
 
 - `/metrics` details metrics of our application. This might include generic metrics as well as custom ones.
 
-`/prometheus` returns metrics like the previous one, but formatted to work with a Prometheus server.
+- `/prometheus` returns metrics like the previous one, but formatted to work with a Prometheus server.
 
-`/scheduledtasks` provides details about every scheduled task within our application.
+- `/scheduledtasks` provides details about every scheduled task within our application.
 
-`/sessions` lists HTTP sessions given we are using Spring Session.
+- `/sessions` lists HTTP sessions given we are using Spring Session.
 
-`/shutdown `performs a graceful shutdown of the application.
+- `/shutdown `performs a graceful shutdown of the application.
 
-`/threaddump` dumps the thread information of the underlying JVM.
+- `/threaddump` dumps the thread information of the underlying JVM.

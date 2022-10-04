@@ -14,7 +14,7 @@ In the `prod` environment, the logs are written to `/var/log/playground.log` fil
 
 In the `dev`  environment, the logs are written to `/var/log/playground-dev`.
 
-In `test` and local (no env), logs will be written/displayed in the console.
+In the `test` and local (no env), logs will be written to the console.
 
 
 ### Details

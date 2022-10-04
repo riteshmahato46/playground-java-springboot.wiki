@@ -7,7 +7,7 @@ Declare a static logger object inside your class
     private static final Logger Logger = LoggerFactory.getLogger(HomeController.class);
 and use it to log messages anywhere in your class
 
-    `Logger.debug("Log message");`
+    Logger.debug("Log message");
 
 ## Logs location
 In the `prod` environment, the logs are written to `/var/log/playground.log` file.

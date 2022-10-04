@@ -3,8 +3,10 @@ Logging is made super easy with the Playground prototype. you're ready to go out
 
 ## Usage
 Declare a static logger object inside your class
+
     `private static final Logger Logger = LoggerFactory.getLogger(HomeController.class);`
 and use it to log messages anywhere in your class
+
     `Logger.debug("Log message");`
 
 ## Logs location

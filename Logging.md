@@ -1,4 +1,3 @@
-# Logging
 Logging is made super easy with the Playground prototype. you're ready to go out of the box.
 
 ## Usage

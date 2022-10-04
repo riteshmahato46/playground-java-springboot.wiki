@@ -1,6 +1,6 @@
 Logging is made super easy with the Playground prototype. you're ready to go out of the box.
 
-## Usage
+### Usage
 Declare a static logger object inside your class
 
     private static final Logger Logger = LoggerFactory.getLogger(HomeController.class);
@@ -8,7 +8,7 @@ and use it to log messages anywhere in your class
 
     Logger.debug("Log message");
 
-## Logs location
+### Logs location
 In the `prod` environment, the logs are written to `/var/log/playground.log` file.
 
 In the `dev`  environment, the logs are written to `/var/log/playground-dev`.
